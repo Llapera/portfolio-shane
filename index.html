@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lovely Shane Teja Portfolio</title>
+<meta name="claude:search" content="Creative portfolio website of a virtual assistant and social media manager. Floating collage of monthly school event flyers, a flyer gallery with school and month switcher and a lightbox, a flip-through snack menu viewer, plus services, experience, tools and contact. Soft teal with pink, yellow and blue accents, dark theme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Dark theme only. Layout idea: floating pill nav, hero with a drifting flyer collage, bento tiles, polaroid-style gallery strip, one teal accent with pink, yellow and blue confetti. */
+:root{--bg:#0a1214;--tile:#111d20;--ink:#ecf3f3;--muted:#92a6a9;--line:#1f3033;--accent:#2fd0b8;--accent-ink:#0a1214;--pink:#f27b92;--yellow:#ffcf5a;--blue:#6b9bd8;--dark:#18292c;--dark-ink:#ecf3f3;--display:'Fraunces',Georgia,'Times New Roman',serif;--body:'Plus Jakarta Sans',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:var(--display);margin:0;line-height:1.08;letter-spacing:-.015em;font-optical-sizing:auto;text-wrap:balance}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.nav{position:sticky;top:12px;z-index:10;margin:12px auto 0;max-width:1080px;padding:0 12px}
+.pill{display:flex;justify-content:space-between;align-items:center;gap:12px;background:color-mix(in srgb,var(--tile) 88%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:99px;padding:8px 10px 8px 20px;flex-wrap:wrap}
+.logo{font:700 1rem var(--display);text-decoration:none}
+.pill ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.pill a.l{text-decoration:none;font-weight:600;font-size:.9rem;color:var(--muted);padding:8px 14px;border-radius:99px;transition:background .2s,color .2s}
+.pill a.l:hover{background:var(--bg);color:var(--ink)}
+.pill a.l.cta{background:var(--accent);color:var(--accent-ink)}
+.hero{padding:56px 0 40px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:32px;align-items:center}
+.avail{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:.9rem;border:1px solid var(--line);background:var(--tile);padding:6px 14px 6px 10px;border-radius:99px}
+.dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.hero h1{font-size:clamp(2.5rem,6.2vw,4.8rem);font-weight:600;margin:24px 0 20px}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--accent);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.16em;background:var(--yellow);border-radius:99px;z-index:-1;opacity:.85}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:50ch}
+.row{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;border-radius:99px;font:700 .98rem var(--body);text-decoration:none;border:1px solid transparent;background:var(--accent);color:var(--accent-ink);cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--accent)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{box-shadow:none;border-color:var(--ink)}
+.collage{position:relative;height:460px}
+.collage::before{content:"";position:absolute;inset:8% 6% 4% 10%;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--yellow),transparent 55%),radial-gradient(circle at 75% 70%,var(--pink),transparent 55%),radial-gradient(circle at 60% 20%,var(--blue),transparent 50%);opacity:.45;filter:blur(30px)}
+.cimg{position:absolute;width:46%;border-radius:14px;border:6px solid #fff;box-shadow:0 18px 40px -16px rgba(13,26,28,.45);background:#fff;animation:drift 7s ease-in-out infinite}
+.cimg img{display:block;width:100%;border-radius:8px}
+.c1{left:2%;top:8%;transform:rotate(-8deg)}
+.c2{right:2%;top:0;transform:rotate(7deg);animation-delay:-2s}
+.c3{left:26%;bottom:0;transform:rotate(-2deg);animation-delay:-4s;width:50%}
+@keyframes drift{50%{translate:0 -12px}}
+.chip-float{position:absolute;z-index:2;font:700 .85rem var(--body);padding:8px 14px;border-radius:99px;background:var(--tile);border:1px solid var(--line);box-shadow:0 8px 20px -10px rgba(13,26,28,.35)}
+.f1{left:0;bottom:24%}.f2{right:0;top:48%}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr}.collage{height:400px}}
+</style>
+<header class="nav"><div class="pill">
+<a class="logo" href="#top">Lovely Shane Teja</a>
+<nav><ul><li><a class="l" href="#flyers">Flyers</a></li><li><a class="l" href="#reels">Reels</a></li><li><a class="l" href="#snack">Snack menu</a></li><li><a class="l" href="#social">Social media</a></li><li><a class="l" href="#experience">Experience</a></li><li><a class="l cta" href="#contact">Contact</a></li></ul></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+<div>
+<span class="avail"><i class="dot"></i>Open to full-time or part-time work</span>
+<h1>Organized admin. <em>Scroll-stopping</em> content.</h1>
+<p class="lead">I'm Lovely Shane Teja, a General Virtual Assistant and CRM Specialist with 3 years of remote experience. I handle social media, Canva design, appointment setting, data entry and bookkeeping for business owners across time zones.</p>
+<div class="row"><a class="btn" href="#flyers">See my designs</a><a class="btn ghost" href="#contact">Work with me</a></div>
+</div>
+<div class="collage" aria-hidden="true">
+<div class="cimg c1"><img src="img/brightonview/november-1.jpg" alt=""></div>
+<div class="cimg c2"><img src="img/parkview/april-1.jpg" alt=""></div>
+<div class="cimg c3"><img src="img/snack/menu-03.jpg" alt=""></div>
+<span class="chip-float f1">Canva design</span><span class="chip-float f2">Monthly flyers</span>
+</div>
+</div></section>
+
+<style>
+.marquee{overflow:hidden;white-space:nowrap;border-block:1px solid var(--line);background:var(--tile)}
+.marquee div{display:inline-flex;gap:28px;padding:14px 0;font:600 1.1rem var(--display);animation:slide 30s linear infinite;color:var(--muted)}
+.marquee span::after{content:"✦";margin-left:28px;color:var(--pink)}
+.marquee span:nth-child(3n)::after{color:var(--yellow)}.marquee span:nth-child(3n+1)::after{color:var(--blue)}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="marquee" aria-hidden="true"><div>
+<span>September</span><span>October</span><span>November</span><span>December</span><span>January</span><span>February</span><span>March</span><span>April</span><span>May</span><span>June</span>
+<span>September</span><span>October</span><span>November</span><span>December</span><span>January</span><span>February</span><span>March</span><span>April</span><span>May</span><span>June</span>
+</div></div>
+
+<style>
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:48px}
+.tile{background:var(--tile);border:1px solid var(--line);border-radius:24px;padding:28px;transition:transform .25s,border-color .25s}
+.tile:hover{transform:translateY(-3px);border-color:var(--accent)}
+.tile h2{font:600 .8rem var(--body);letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;color:var(--muted)}
+.t7{grid-column:span 7}.t5{grid-column:span 5}
+.svc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:6px 24px}
+.svc li{display:flex;gap:10px;align-items:baseline;font:500 1.05rem var(--body);padding:10px 0;border-bottom:1px solid var(--line)}
+.svc li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.svc li:nth-child(4n+2)::before{background:var(--pink)}.svc li:nth-child(4n+3)::before{background:var(--yellow)}.svc li:nth-child(4n)::before{background:var(--blue)}
+.big{background:var(--accent);color:var(--accent-ink);border-color:var(--accent);display:flex;flex-direction:column;justify-content:space-between;min-height:220px}
+.big h2{color:inherit;opacity:.85}
+.big b{font:600 5.5rem/1 var(--display);letter-spacing:-.04em}
+.big span{font-weight:700}
+.big:hover{border-color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-weight:600;font-size:.9rem;padding:7px 14px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.dark{background:var(--dark);color:var(--dark-ink);border-color:var(--dark)}
+.dark h2{color:inherit;opacity:.7}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:6px}
+.facts b{display:block;font:600 1.3rem/1.25 var(--display)}
+.facts span{font-size:.88rem;opacity:.75}
+@media (max-width:820px){.t7,.t5{grid-column:span 12}.svc{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+</style>
+<section class="wrap"><div class="bento">
+<div class="tile t7"><h2>What I do</h2>
+<ul class="svc"><li>Social media management</li><li>Canva content design</li><li>Short-form video</li><li>Appointment setting</li><li>CRM management</li><li>Data entry and cleaning</li><li>Bookkeeping</li><li>Calendar and email management</li></ul></div>
+<div class="tile t5 big"><h2>Remote experience</h2><b>3 yrs</b><span>Supporting business owners across time zones</span></div>
+<div class="tile t5"><h2>CRM platforms</h2><div class="chips"><span class="chip">HubSpot</span><span class="chip">Zoho CRM</span><span class="chip">Streak</span><span class="chip">GoHighLevel</span></div></div>
+<div class="tile t7 dark"><h2>Good to know</h2>
+<div class="facts"><div><b>BSEd Mathematics</b><span>Cebu Technological University, graduated May 2026</span></div><div><b>Worked while studying</b><span>Managed client work through full-time university</span></div><div><b>Full-time or part-time</b><span>Open to both</span></div></div></div>
+</div></section>
+
+<style>
+section.block{padding:96px 0 0}
+.kicker{font-weight:700;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.block h2.t{font-size:clamp(2rem,4.6vw,3.2rem);font-weight:600;margin-bottom:16px;max-width:18ch}
+.block .intro{color:var(--muted);max-width:58ch;margin-bottom:28px}
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;background:var(--tile);border:1px solid var(--line);border-radius:99px;padding:4px}
+.seg button{font:600 .9rem var(--body);padding:9px 18px;border:0;border-radius:99px;background:transparent;color:var(--muted);cursor:pointer;transition:background .2s,color .2s}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.months{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 28px}
+.months button{font:600 .88rem var(--body);padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--tile);color:var(--ink);cursor:pointer;transition:transform .15s,background .2s}
+.months button:hover{transform:translateY(-2px)}
+.months button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.strip{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 6px 34px;min-width:0}
+.pol{flex:none;width:min(280px,72vw);scroll-snap-align:start;background:#fff;color:#0d1a1c;border-radius:10px;padding:10px 10px 14px;box-shadow:0 14px 30px -14px rgba(13,26,28,.45);border:0;cursor:zoom-in;text-align:left;font:inherit;transition:transform .25s,box-shadow .25s}
+.pol:nth-child(odd){transform:rotate(-1.8deg)}.pol:nth-child(even){transform:rotate(1.6deg)}
+.pol:hover{transform:rotate(0) translateY(-8px) scale(1.03);box-shadow:0 24px 40px -16px rgba(13,26,28,.55)}
+.pol img{display:block;width:100%;border-radius:4px;aspect-ratio:1545/1999;object-fit:cover;background:#eee}
+.pol span{display:block;margin-top:10px;font:600 .88rem var(--body);min-height:1.4em}
+.pol small{display:block;color:#57676a;font-size:.78rem}
+.hint{color:var(--muted);font-size:.88rem;margin-top:4px}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(6,12,14,.88);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lbbox{position:relative;max-width:min(94vw,560px);max-height:92vh;display:flex;flex-direction:column;gap:10px;align-items:center}
+.lbbox img{max-width:100%;max-height:78vh;border-radius:10px;background:#fff;object-fit:contain}
+.lbcap{color:#fff;font-weight:600;text-align:center;font-size:.95rem}
+.lbbtn{position:absolute;top:50%;translate:0 -50%;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#0d1a1c;font:700 1.3rem var(--body);cursor:pointer}
+.lbp{left:-60px}.lbn{right:-60px}
+.lbx{position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#0d1a1c;font:700 1.2rem var(--body);cursor:pointer}
+@media (max-width:700px){.lbp{left:4px}.lbn{right:4px}}
+</style>
+<section class="block" id="flyers"><div class="wrap">
+<div class="kicker">Canva design</div>
+<h2 class="t">Monthly event flyers</h2>
+<p class="intro">A full school year of flyers for two Montessori schools. Pick a school and a month, then tap a flyer to view it large.</p>
+<div class="seg" id="schoolseg" role="group" aria-label="School">
+<button type="button" data-s="brightonview" aria-pressed="true">BrightonView Montessori</button><button type="button" data-s="parkview" aria-pressed="false">Parkview Montessori</button>
+</div>
+<div class="months" id="months" role="group" aria-label="Month"></div>
+<div class="strip" id="strip"></div>
+<p class="hint">Scroll sideways for more flyers this month.</p>
+</div></section>
+
+<style>
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:18px}
+.vc{position:relative;border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.vf{position:relative;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 0 0 1px var(--line),0 16px 30px -14px rgba(0,0,0,.7);transition:transform .3s,box-shadow .3s}
+.vf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vc:hover .vf,.vc:focus-visible .vf{transform:translateY(-6px) rotate(-.8deg);box-shadow:0 0 0 2px var(--accent),0 24px 40px -16px rgba(0,0,0,.8)}
+.vc:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:22px}
+.vplay{position:absolute;left:12px;bottom:12px;width:48px;height:48px;border-radius:50%;background:var(--accent);display:grid;place-items:center;transition:transform .25s}
+.vplay svg{width:16px;height:16px;fill:var(--accent-ink);margin-left:3px}
+.vc:hover .vplay{transform:scale(1.12)}
+.vdur{position:absolute;right:10px;top:10px;font:700 .78rem var(--body);padding:3px 10px;border-radius:99px;background:rgba(0,0,0,.65);color:#fff}
+.vc h3{font:700 1rem var(--body);letter-spacing:0;margin:14px 0 4px;line-height:1.3}
+.vc p{color:var(--muted);font-size:.88rem;line-height:1.5}
+.vm{position:fixed;inset:0;z-index:60;background:rgba(4,9,11,.92);display:none;align-items:center;justify-content:center;padding:16px}
+.vm.on{display:flex}
+.vmbox{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:min(92vw,420px);width:100%}
+.vmbox video{max-height:78vh;max-width:100%;border-radius:16px;background:#000}
+.vmcap{color:#fff;text-align:center;font-weight:600}
+.vmcap small{display:block;font-weight:400;opacity:.75;margin-top:2px}
+.vmrow{display:flex;gap:10px}
+.vmrow button,.vmx{min-width:46px;min-height:46px;border-radius:99px;border:1px solid rgba(255,255,255,.4);background:none;color:#fff;font:700 .95rem var(--body);padding:0 18px;cursor:pointer}
+.vmrow button:hover,.vmx:hover{border-color:var(--accent);color:var(--accent)}
+.vmx{position:fixed;top:16px;right:16px;font-size:1.1rem;padding:0;background:#fff;color:#0d1a1c}
+</style>
+<section class="block" id="reels"><div class="wrap">
+<div class="kicker">Video editing</div>
+<h2 class="t">Church event reels</h2>
+<p class="intro">Short reels made for Youth Rock Delight, a church youth ministry in Consolacion, Cebu: trend-style invites and event recaps. Tap a video to watch.</p>
+<div class="vgrid" id="vgrid"></div>
+</div></section>
+
+<style>
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:start}
+.screen{position:relative;background:var(--tile);border:1px solid var(--line);border-radius:24px;padding:12px}
+.screen img{display:block;width:100%;border-radius:14px;aspect-ratio:16/9;object-fit:cover}
+.sbtn{position:absolute;top:50%;translate:0 -50%;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:#0d1a1c;font:700 1.2rem var(--body);cursor:pointer;box-shadow:0 8px 20px -8px rgba(13,26,28,.5);transition:transform .15s}
+.sbtn:hover{transform:scale(1.08)}
+.sp{left:22px}.sn{right:22px}
+.count{position:absolute;bottom:22px;left:50%;translate:-50% 0;background:rgba(13,26,28,.78);color:#fff;font:600 .82rem var(--body);padding:5px 14px;border-radius:99px}
+.thumbs{display:grid;grid-template-columns:1fr;gap:8px;max-height:380px;overflow-y:auto;padding-right:4px}
+.thumbs button{border:2px solid transparent;border-radius:10px;padding:0;background:none;cursor:pointer;overflow:hidden;opacity:.7;transition:opacity .2s,border-color .2s}
+.thumbs button img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.thumbs button[aria-current="true"]{border-color:var(--accent);opacity:1}
+.thumbs button:hover{opacity:1}
+@media (max-width:760px){.viewer{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(4,1fr);max-height:none;overflow:visible}}
+</style>
+<section class="block" id="snack"><div class="wrap">
+<div class="kicker">PowerPoint design</div>
+<h2 class="t">2026-2027 snack menu</h2>
+<p class="intro">A 12-slide monthly snack calendar with a floral theme. Flip through it below.</p>
+<div class="viewer">
+<div class="screen"><img id="sbig" src="img/snack/menu-01.jpg" alt="Snack menu slide 1"><button class="sbtn sp" type="button" id="sprev" aria-label="Previous slide">‹</button><button class="sbtn sn" type="button" id="snext" aria-label="Next slide">›</button><span class="count" id="scount">1 / 12</span></div>
+<div class="thumbs" id="sthumbs"></div>
+</div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--tile);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px) rotate(-.4deg);border-color:var(--accent)}
+.cap{height:120px;padding:18px 20px;display:flex;align-items:flex-end;font:600 2.4rem/1 var(--display);color:rgba(255,255,255,.95);letter-spacing:-.04em}
+.g1{background:radial-gradient(120% 140% at 0% 0%,#8ff0dc 0%,#0f9d8a 55%,#075e57 100%)}
+.g2{background:radial-gradient(120% 140% at 100% 0%,#ffe9a6 0%,#f5a524 55%,#a8620b 100%)}
+.g3{background:radial-gradient(120% 140% at 0% 100%,#ffc0d0 0%,#e8527f 55%,#8d2250 100%)}
+.g4{background:radial-gradient(120% 140% at 100% 100%,#b8c6ff 0%,#5871e8 55%,#2a3a96 100%)}
+.card .body{padding:22px 24px 26px}
+.card h3{font-size:1.25rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.96rem}
+</style>
+<section class="block" id="social"><div class="wrap">
+<div class="kicker">Social media</div>
+<h2 class="t">How I manage your socials</h2>
+<div class="cards">
+<article class="card"><div class="cap g1">01</div><div class="body"><h3>Plan and schedule</h3><p>I plan content across your social platforms and schedule it so your pages stay active.</p></div></article>
+<article class="card"><div class="cap g2">02</div><div class="body"><h3>Design and edit</h3><p>I make social media graphics and short-form video content in Canva, including captions, TikTok and Reels.</p></div></article>
+<article class="card"><div class="cap g3">03</div><div class="body"><h3>Engage the audience</h3><p>I manage audience engagement and reply to community comments and messages.</p></div></article>
+<article class="card"><div class="cap g4">04</div><div class="body"><h3>Track and adjust</h3><p>I monitor how content performs in Meta Business Suite and adjust the schedule for better results.</p></div></article>
+</div>
+</div></section>
+
+<style>
+.xp{display:grid;gap:16px}
+.xhead{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline;margin-bottom:20px}
+.xhead h3{font-size:1.5rem}
+.xhead span{color:var(--muted);font-weight:600}
+.xgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.xi{border-top:1px solid var(--line);padding-top:14px}
+.xi h4{font:700 1rem var(--body);margin:0 0 6px}
+.xi p{color:var(--muted);font-size:.95rem}
+.tools .chip{background:var(--tile);padding:10px 18px;font-size:.95rem}
+.tools .chip:hover{border-color:var(--accent)}
+</style>
+<section class="block" id="experience"><div class="wrap">
+<div class="kicker">Experience</div>
+<h2 class="t">What I handled for clients</h2>
+<div class="tile xp">
+<div class="xhead"><h3>General Virtual Assistant</h3><span>Freelance / Remote · 2022 to 2025</span></div>
+<div class="xgrid">
+<div class="xi"><h4>Administrative support</h4><p>Managed calendars, inboxes and day-to-day admin. Handled data entry, document organization and file management in Google Workspace and MS Office. Coordinated meetings across time zones on Zoom, Slack and Google Meet, and kept task boards organized in Trello.</p></div>
+<div class="xi"><h4>CRM management</h4><p>Maintained accurate contact databases in HubSpot, Zoho CRM, Streak and GoHighLevel. Tagged and segmented contacts for outreach, kept pipelines current for sales follow-up and pulled basic reports on lead status.</p></div>
+<div class="xi"><h4>Appointment setting</h4><p>Prospected and qualified leads, scheduled appointments, and sent confirmation and reminder messages to reduce no-shows. Followed up with prospects to keep sales calendars full.</p></div>
+<div class="xi"><h4>Social media management</h4><p>Planned and scheduled content, designed graphics and short-form video in Canva, managed engagement, and monitored performance in Meta Business Suite.</p></div>
+<div class="xi"><h4>Bookkeeping</h4><p>Recorded transactions and reconciled accounts, tracked expenses, prepared invoices and financial summaries, and organized records in Google Sheets and Excel for easy client review.</p></div>
+</div>
+</div>
+<div class="tools chips" style="margin-top:20px"><span class="chip">Canva</span><span class="chip">Meta Business Suite</span><span class="chip">Google Workspace</span><span class="chip">MS Office Suite</span><span class="chip">Trello</span><span class="chip">Slack</span><span class="chip">Zoom</span><span class="chip">Google Meet</span></div>
+</div></section>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.about h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:600}
+.about p{color:var(--muted)}.about p+p{margin-top:14px}
+@media (max-width:760px){.about{grid-template-columns:1fr;gap:16px}}
+.contact{background:var(--dark);color:var(--dark-ink);border-radius:32px;padding:clamp(32px,6vw,72px);position:relative;overflow:hidden}
+.contact::after{content:"";position:absolute;right:-80px;top:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,var(--accent),transparent 70%);opacity:.5}
+.contact::before{content:"";position:absolute;left:-60px;bottom:-90px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,var(--pink),transparent 70%);opacity:.4}
+.contact>*{position:relative;z-index:1}
+.contact h2{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:600;max-width:13ch}
+.contact p{opacity:.8;max-width:44ch;margin-top:16px}
+.contact .btn.ghost{color:var(--dark-ink);border-color:rgba(255,255,255,.3)}
+.contact .btn.ghost:hover{border-color:var(--dark-ink)}
+.contact small{display:block;margin-top:26px;opacity:.75;font-size:.92rem}
+footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem}
+</style>
+<section class="block"><div class="wrap"><div class="about">
+<h2>Structured and accurate.</h2>
+<div><p>My Mathematics background gives me a structured, accurate approach to every task. I'm fully proficient in HubSpot, Zoho, GoHighLevel and Canva.</p>
+<p>I earned my Bachelor of Secondary Education, Major in Mathematics, at Cebu Technological University, Consolacion Campus (2022 to 2026), while handling client work, so time management and reliability are habits for me.</p></div>
+</div></div></section>
+<section class="block" id="contact"><div class="wrap">
+<div class="contact">
+<h2>Need a reliable VA?</h2>
+<p>Tell me what you need help with and I'll get back to you.</p>
+<div class="row"><a class="btn" href="https://wa.me/639682423792">Chat on WhatsApp</a><a class="btn ghost" href="mailto:tejalovelyshane@gmail.com">Email me</a><button class="btn ghost" type="button" id="copy">Copy email</button></div>
+<small>tejalovelyshane@gmail.com · WhatsApp 0968 242 3792 · Looc, Tayud, Consolacion, Cebu, Philippines</small>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Lovely Shane Teja</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Flyer viewer">
+<button class="lbx" type="button" id="lbx" aria-label="Close">✕</button>
+<div class="lbbox"><img id="lbimg" alt=""><div class="lbcap" id="lbcap"></div>
+<button class="lbbtn lbp" type="button" id="lbp" aria-label="Previous flyer">‹</button><button class="lbbtn lbn" type="button" id="lbn" aria-label="Next flyer">›</button></div>
+</div>
+
+<div class="vm" id="vm" role="dialog" aria-modal="true" aria-label="Video player">
+<button class="vmx" type="button" id="vmx" aria-label="Close">✕</button>
+<div class="vmbox"><video id="vmv" controls playsinline></video><div class="vmcap" id="vmcap"></div>
+<div class="vmrow"><button type="button" id="vmp" aria-label="Previous video">← Prev</button><button type="button" id="vmn" aria-label="Next video">Next →</button></div></div>
+</div>
+
+<script>
+(function(){
+var R=[
+['36207449',"What's missing? YO_TH","Trend-style invite: each member points to camera, then the Increasing poster.",'0:20'],
+['F92D0959','It only takes one','Hand-in-hand dance trend inviting friends, ending on the event posters.','0:23'],
+['099C2CFC','Come take a look at us','Event montage: live band, a packed crowd and the basketball segment.','0:33'],
+['1D338877','Overcoming Life Struggles recap','Recap of speakers, games and fellowship, closing on the invitation poster.','1:06'],
+['CECF91E8','Unshakable recap','Collage-style recap with a scripture quote overlay and the event poster.','0:42'],
+['FAEE7F1A','Increasing recap','Recap of praise, fellowship and group photos from the November event.','0:53'],
+['F016CE6D','Sunday Worship recap','Highlights from Sunday worship: drums, worship leader, keys and the congregation.','0:35']
+];
+var g=document.getElementById('vgrid'),vm=document.getElementById('vm'),vv=document.getElementById('vmv'),cap=document.getElementById('vmcap'),ci=0,last=null;
+R.forEach(function(r,i){
+var b=document.createElement('button');b.type='button';b.className='vc';b.setAttribute('aria-label','Play '+r[1]);
+b.innerHTML='<div class="vf"><img alt="" loading="lazy"><span class="vdur"></span><span class="vplay"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></span></div><h3></h3><p></p>';
+b.querySelector('img').src='church/t/'+r[0]+'.jpg';
+b.querySelector('.vdur').textContent=r[3];b.querySelector('h3').textContent=r[1];b.querySelector('p').textContent=r[2];
+b.addEventListener('click',function(){last=b;vm.classList.add('on');document.body.style.overflow='hidden';show(i);document.getElementById('vmx').focus();});
+g.appendChild(b);});
+function show(i){ci=(i+R.length)%R.length;var r=R[ci];vv.poster='church/t/'+r[0]+'.jpg';vv.src='church/v/'+r[0]+'.mp4';
+cap.innerHTML='';var t=document.createElement('span');t.textContent=r[1];var s=document.createElement('small');s.textContent='Youth Rock Delight · '+(ci+1)+' / '+R.length;cap.appendChild(t);cap.appendChild(s);
+var p=vv.play();if(p&&p.catch)p.catch(function(){});}
+function close(){vv.pause();vv.removeAttribute('src');vv.load();vm.classList.remove('on');document.body.style.overflow='';if(last)last.focus();}
+document.getElementById('vmx').addEventListener('click',close);
+document.getElementById('vmp').addEventListener('click',function(){show(ci-1);});
+document.getElementById('vmn').addEventListener('click',function(){show(ci+1);});
+vm.addEventListener('click',function(e){if(e.target===vm)close();});
+document.addEventListener('keydown',function(e){if(!vm.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(ci+1);if(e.key==='ArrowLeft')show(ci-1);});
+})();
+</script>
+
+<script>
+(function(){
+var M={"brightonview":{"December":[{"src":"img/brightonview/december-1.jpg","t":null},{"src":"img/brightonview/december-2.jpg","t":null},{"src":"img/brightonview/december-3.jpg","t":null}],"November":[{"src":"img/brightonview/november-1.jpg","t":"November Event Overview"},{"src":"img/brightonview/november-2.jpg","t":"Friendsgiving"},{"src":"img/brightonview/november-3.jpg","t":"Friendsgiving"},{"src":"img/brightonview/november-4.jpg","t":"Veteran's Day"}],"May":[{"src":"img/brightonview/may-1.jpg","t":"Month Overview"},{"src":"img/brightonview/may-2.jpg","t":"Memorial Day"},{"src":"img/brightonview/may-3.jpg","t":"Open House"},{"src":"img/brightonview/may-4.jpg","t":"Open House"},{"src":"img/brightonview/may-5.jpg","t":"Open House"},{"src":"img/brightonview/may-6.jpg","t":"Open House"}],"June":[{"src":"img/brightonview/june-1.jpg","t":null},{"src":"img/brightonview/june-2.jpg","t":null},{"src":"img/brightonview/june-3.jpg","t":null},{"src":"img/brightonview/june-4.jpg","t":null},{"src":"img/brightonview/june-5.jpg","t":null}],"September":[{"src":"img/brightonview/september-1.jpg","t":null},{"src":"img/brightonview/september-2.jpg","t":null},{"src":"img/brightonview/september-3.jpg","t":null},{"src":"img/brightonview/september-4.jpg","t":null},{"src":"img/brightonview/september-5.jpg","t":null}],"February":[{"src":"img/brightonview/february-1.jpg","t":"Month Overview"},{"src":"img/brightonview/february-2.jpg","t":"Mid-Winter Break"},{"src":"img/brightonview/february-3.jpg","t":"Mid-Winter Break"},{"src":"img/brightonview/february-4.jpg","t":"Presidents Day"}],"March":[{"src":"img/brightonview/march-1.jpg","t":"Month Overview"},{"src":"img/brightonview/march-2.jpg","t":"Special Grown-Up Day"},{"src":"img/brightonview/march-3.jpg","t":"Teacher In-Service Day"},{"src":"img/brightonview/march-4.jpg","t":"Teacher In-Service Day"},{"src":"img/brightonview/march-5.jpg","t":"Teacher In-Service Day"}],"October":[{"src":"img/brightonview/october-1.jpg","t":"Upcoming Events: October"},{"src":"img/brightonview/october-2.jpg","t":"Halloween & Other Tradition Celebrations"},{"src":"img/brightonview/october-3.jpg","t":"Halloween & Other Tradition Celebrations"}],"January":[{"src":"img/brightonview/january-1.jpg","t":"Month Overview"},{"src":"img/brightonview/january-2.jpg","t":"First Day Back to School"},{"src":"img/brightonview/january-3.jpg","t":"MLK Jr. Day"},{"src":"img/brightonview/january-4.jpg","t":"MLK Jr. Day"}],"April":[{"src":"img/brightonview/april-1.jpg","t":"Month Overview"},{"src":"img/brightonview/april-2.jpg","t":"April 23-24 Camp Sign-Up"},{"src":"img/brightonview/april-3.jpg","t":"Spring Break"}]},"parkview":{"April":[{"src":"img/parkview/april-1.jpg","t":"Month Overview"},{"src":"img/parkview/april-2.jpg","t":"April 23-24 Camp Sign-Up"},{"src":"img/parkview/april-3.jpg","t":"Spring Break"}],"February":[{"src":"img/parkview/february-1.jpg","t":"Month Overview"},{"src":"img/parkview/february-2.jpg","t":"Mid-Winter Break"},{"src":"img/parkview/february-3.jpg","t":"Mid-Winter Break"},{"src":"img/parkview/february-4.jpg","t":"Presidents Day"}],"November":[{"src":"img/parkview/november-1.jpg","t":"November Event Overview"},{"src":"img/parkview/november-2.jpg","t":"Friendsgiving"},{"src":"img/parkview/november-3.jpg","t":"Friendsgiving"},{"src":"img/parkview/november-4.jpg","t":"Veteran's Day"}],"January":[{"src":"img/parkview/january-1.jpg","t":"Month Overview"},{"src":"img/parkview/january-2.jpg","t":"First Day Back to School"},{"src":"img/parkview/january-3.jpg","t":"MLK Jr. Day"},{"src":"img/parkview/january-4.jpg","t":"MLK Jr. Day"}],"May":[{"src":"img/parkview/may-1.jpg","t":"Month Overview"},{"src":"img/parkview/may-2.jpg","t":"Memorial Day"},{"src":"img/parkview/may-3.jpg","t":"Open House"},{"src":"img/parkview/may-4.jpg","t":"Open House"},{"src":"img/parkview/may-5.jpg","t":"Open House"},{"src":"img/parkview/may-6.jpg","t":"Open House"}],"December":[{"src":"img/parkview/december-1.jpg","t":null},{"src":"img/parkview/december-2.jpg","t":null},{"src":"img/parkview/december-3.jpg","t":null}],"October":[{"src":"img/parkview/october-1.jpg","t":"Upcoming Events: October"},{"src":"img/parkview/october-2.jpg","t":"Halloween & Other Tradition Celebrations"},{"src":"img/parkview/october-3.jpg","t":"Halloween & Other Tradition Celebrations"}],"March":[{"src":"img/parkview/march-1.jpg","t":"Month Overview"},{"src":"img/parkview/march-2.jpg","t":"Special Grown-Up Day"},{"src":"img/parkview/march-3.jpg","t":"Teacher In-Service Day"},{"src":"img/parkview/march-4.jpg","t":"Teacher In-Service Day"},{"src":"img/parkview/march-5.jpg","t":"Teacher In-Service Day"}],"September":[{"src":"img/parkview/september-1.jpg","t":null},{"src":"img/parkview/september-2.jpg","t":null},{"src":"img/parkview/september-3.jpg","t":null},{"src":"img/parkview/september-4.jpg","t":null}],"June":[{"src":"img/parkview/june-1.jpg","t":null},{"src":"img/parkview/june-2.jpg","t":null},{"src":"img/parkview/june-3.jpg","t":null},{"src":"img/parkview/june-4.jpg","t":null},{"src":"img/parkview/june-5.jpg","t":null}]},"snack":["img/snack/menu-01.jpg","img/snack/menu-02.jpg","img/snack/menu-03.jpg","img/snack/menu-04.jpg","img/snack/menu-05.jpg","img/snack/menu-06.jpg","img/snack/menu-07.jpg","img/snack/menu-08.jpg","img/snack/menu-09.jpg","img/snack/menu-10.jpg","img/snack/menu-11.jpg","img/snack/menu-12.jpg"]};
+var ORDER=['September','October','November','December','January','February','March','April','May','June'];
+var NAMES={brightonview:'BrightonView Montessori',parkview:'Parkview Montessori'};
+var school='brightonview',month='November',cur=[],idx=0;
+var months=document.getElementById('months'),strip=document.getElementById('strip');
+
+function buildMonths(){
+months.innerHTML='';
+ORDER.forEach(function(m){
+if(!M[school][m])return;
+var b=document.createElement('button');b.type='button';b.textContent=m;
+b.setAttribute('aria-pressed',m===month?'true':'false');
+b.addEventListener('click',function(){month=m;render();});
+months.appendChild(b);});
+}
+function render(){
+buildMonths();
+cur=M[school][month]||[];
+strip.innerHTML='';strip.scrollLeft=0;
+cur.forEach(function(it,i){
+var b=document.createElement('button');b.type='button';b.className='pol';
+var im=document.createElement('img');im.src=it.src;im.alt=(it.t||month+' flyer')+' flyer';im.loading='lazy';
+var sp=document.createElement('span');sp.textContent=it.t||(month+' flyer '+(i+1));
+var sm=document.createElement('small');sm.textContent=NAMES[school]+' · '+month;
+b.appendChild(im);b.appendChild(sp);b.appendChild(sm);
+b.addEventListener('click',function(){openLb(i);});
+strip.appendChild(b);});
+}
+document.querySelectorAll('[data-s]').forEach(function(b){b.addEventListener('click',function(){
+school=b.getAttribute('data-s');
+document.querySelectorAll('[data-s]').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+if(!M[school][month])month='November';
+render();});});
+render();
+
+var lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbcap=document.getElementById('lbcap');
+function showLb(){var it=cur[idx];lbimg.src=it.src;lbimg.alt=it.t||'Flyer';lbcap.textContent=(it.t||month+' flyer')+' · '+NAMES[school]+' · '+(idx+1)+' / '+cur.length;}
+function openLb(i){idx=i;showLb();lb.classList.add('on');}
+function closeLb(){lb.classList.remove('on');}
+function step(d){idx=(idx+d+cur.length)%cur.length;showLb();}
+document.getElementById('lbx').addEventListener('click',closeLb);
+document.getElementById('lbp').addEventListener('click',function(){step(-1);});
+document.getElementById('lbn').addEventListener('click',function(){step(1);});
+lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+document.addEventListener('keydown',function(e){
+if(!lb.classList.contains('on'))return;
+if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1);});
+
+var S=M.snack,si=0,sbig=document.getElementById('sbig'),sc=document.getElementById('scount'),th=document.getElementById('sthumbs');
+S.forEach(function(src,i){
+var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Slide '+(i+1));
+var im=document.createElement('img');im.src=src;im.alt='';im.loading='lazy';b.appendChild(im);
+b.addEventListener('click',function(){go(i);});th.appendChild(b);});
+function go(i){si=(i+S.length)%S.length;sbig.src=S[si];sbig.alt='Snack menu slide '+(si+1);sc.textContent=(si+1)+' / '+S.length;
+Array.prototype.forEach.call(th.children,function(b,j){if(j===si)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');});}
+document.getElementById('sprev').addEventListener('click',function(){go(si-1);});
+document.getElementById('snext').addEventListener('click',function(){go(si+1);});
+go(0);
+
+document.getElementById('copy').addEventListener('click',function(){
+var btn=this,t='tejalovelyshane@gmail.com';
+try{navigator.clipboard.writeText(t).then(function(){btn.textContent='Copied!';setTimeout(function(){btn.textContent='Copy email';},1800);},function(){btn.textContent=t;});}catch(e){btn.textContent=t;}
+});
+})();
+</script>
+</body>
+</html>
