@@ -91,6 +91,19 @@ p{margin:0}a{color:inherit}
 .me{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:16px;margin-top:56px}
 .card-me{background:var(--tile);border:1px solid var(--line);border-radius:28px;padding:32px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
 .avatar{width:180px;height:180px;object-fit:cover;object-position:center 20%;border-radius:50%;display:grid;place-items:center;font:600 3.2rem var(--display);color:#fff;background:radial-gradient(120% 120% at 20% 10%,#ffc0d0 0%,#e8527f 40%,#0f9d8a 100%);border:4px solid var(--bg);box-shadow:0 0 0 3px var(--accent);margin-bottom:12px}
+.photo{position:relative;width:min(270px,78%);aspect-ratio:4/5;margin:6px auto 30px}
+.photo img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;object-position:center 15%;border-radius:999px 999px 28px 28px;border:5px solid var(--bg);box-shadow:0 0 0 2px var(--accent),0 24px 40px -18px rgba(0,0,0,.7)}
+.blob{position:absolute;z-index:0;border-radius:50%}
+.b1{width:70%;aspect-ratio:1;right:-22%;top:-8%;background:var(--pink);opacity:.9}
+.b2{width:55%;aspect-ratio:1;left:-20%;bottom:-8%;background:var(--yellow);opacity:.9;border-radius:30% 70% 60% 40%}
+.ring{position:absolute;z-index:1;inset:-10%;border:2px dashed var(--accent);border-radius:50%;opacity:.7;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.st{position:absolute;z-index:3;font:700 .78rem var(--body);padding:6px 12px;border-radius:99px;background:var(--tile);border:1px solid var(--line);box-shadow:0 8px 18px -8px rgba(0,0,0,.6);white-space:nowrap;transition:transform .2s}
+.st:hover{transform:rotate(0) scale(1.06)}
+.s1{left:-14%;top:16%;transform:rotate(-8deg)}
+.s2{right:-16%;top:48%;transform:rotate(6deg)}
+.s3{left:-6%;bottom:6%;transform:rotate(-4deg)}
+@media (max-width:860px){.photo{width:min(260px,70%)}}
 .card-me h2{font-size:1.7rem}
 .card-me .role{color:var(--accent);font-weight:700;font-size:.95rem}
 .card-me .chips{justify-content:center;margin-top:14px}
@@ -108,7 +121,7 @@ p{margin:0}a{color:inherit}
 </style>
 <section class="wrap me" id="about">
 <aside class="card-me">
-<img class="avatar" src="img/profile.jpg" alt="Portrait of Lovely Shane Teja" width="180" height="180">
+<div class="photo"><i class="ring"></i><i class="blob b1"></i><i class="blob b2"></i><img src="img/profile.jpg" alt="Portrait of Lovely Shane Teja" width="280" height="350"><span class="st s1">CRM specialist</span><span class="st s2">Canva design</span><span class="st s3">3 yrs remote</span></div>
 <h2>Lovely Shane Teja</h2>
 <span class="role">General Virtual Assistant · CRM Specialist</span>
 <div class="chips"><span class="chip">Consolacion, Cebu, PH</span><span class="chip">Full-time or part-time</span><span class="chip">3 yrs remote</span></div>
