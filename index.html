@@ -57,7 +57,7 @@ p{margin:0}a{color:inherit}
 </style>
 <header class="nav"><div class="pill">
 <a class="logo" href="#top">Lovely Shane Teja</a>
-<nav><ul><li><a class="l" href="#flyers">Flyers</a></li><li><a class="l" href="#reels">Reels</a></li><li><a class="l" href="#snack">Snack menu</a></li><li><a class="l" href="#social">Social media</a></li><li><a class="l" href="#experience">Experience</a></li><li><a class="l cta" href="#contact">Contact</a></li></ul></nav>
+<nav><ul><li><a class="l" href="#about">About</a></li><li><a class="l" href="#skills">Skills</a></li><li><a class="l" href="#experience">Experience</a></li><li><a class="l" href="#flyers">Work</a></li><li><a class="l cta" href="#contact">Contact</a></li></ul></nav>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
@@ -86,6 +86,47 @@ p{margin:0}a{color:inherit}
 <span>September</span><span>October</span><span>November</span><span>December</span><span>January</span><span>February</span><span>March</span><span>April</span><span>May</span><span>June</span>
 <span>September</span><span>October</span><span>November</span><span>December</span><span>January</span><span>February</span><span>March</span><span>April</span><span>May</span><span>June</span>
 </div></div>
+
+<style>
+.me{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:16px;margin-top:56px}
+.card-me{background:var(--tile);border:1px solid var(--line);border-radius:28px;padding:32px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.avatar{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;font:600 3.2rem var(--display);color:#fff;background:radial-gradient(120% 120% at 20% 10%,#ffc0d0 0%,#e8527f 40%,#0f9d8a 100%);border:4px solid var(--bg);box-shadow:0 0 0 3px var(--accent);margin-bottom:12px}
+.card-me h2{font-size:1.7rem}
+.card-me .role{color:var(--accent);font-weight:700;font-size:.95rem}
+.card-me .chips{justify-content:center;margin-top:14px}
+.card-me .btn{margin-top:18px;padding:12px 22px}
+.intro-me{background:var(--tile);border:1px solid var(--line);border-radius:28px;padding:clamp(26px,4vw,40px)}
+.intro-me h2{font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:14px}
+.intro-me>p{color:var(--muted);margin-bottom:12px}
+.help{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.help div{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:16px 18px;transition:border-color .2s,transform .2s}
+.help div:hover{border-color:var(--accent);transform:translateY(-2px)}
+.help b{display:block;font:600 1.05rem var(--display);margin-bottom:4px}
+.help span{color:var(--muted);font-size:.9rem;line-height:1.5;display:block}
+.hl{font:700 .8rem var(--body);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:24px 0 0}
+@media (max-width:860px){.me{grid-template-columns:1fr}.help{grid-template-columns:1fr}}
+</style>
+<section class="wrap me" id="about">
+<aside class="card-me">
+<div class="avatar" aria-hidden="true">LS</div>
+<h2>Lovely Shane Teja</h2>
+<span class="role">General Virtual Assistant · CRM Specialist</span>
+<div class="chips"><span class="chip">Consolacion, Cebu, PH</span><span class="chip">Full-time or part-time</span><span class="chip">3 yrs remote</span></div>
+<a class="btn" href="#contact">Get in touch</a>
+</aside>
+<div class="intro-me">
+<h2>Hi, I'm Shane.</h2>
+<p>I'm a detail-oriented virtual assistant and CRM specialist based in Consolacion, Cebu. For the past 3 years I've worked remotely with business owners on data entry, appointment setting, bookkeeping and social media management, often while studying full-time.</p>
+<p>My Mathematics background gives me a structured, accurate approach to every task, and I'm comfortable working independently across time zones. I graduated in May 2026 and I'm now open to full-time or part-time roles.</p>
+<div class="hl">How I can help your company</div>
+<div class="help">
+<div><b>A clean CRM</b><span>I keep contacts tagged and pipelines current in HubSpot, Zoho, Streak or GoHighLevel, so follow-ups never fall through.</span></div>
+<div><b>A fuller calendar</b><span>I prospect, qualify leads and book appointments, then send reminders to cut down no-shows.</span></div>
+<div><b>A steady social presence</b><span>I plan and schedule content, design graphics and short videos in Canva, and reply to your audience.</span></div>
+<div><b>Less admin for you</b><span>I handle inboxes, calendars, data entry and bookkeeping, so you can focus on the work that grows the business.</span></div>
+</div>
+</div>
+</section>
 
 <style>
 .bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:16px;margin-top:48px}
@@ -287,11 +328,33 @@ section.block{padding:96px 0 0}
 .contact small{display:block;margin-top:26px;opacity:.75;font-size:.92rem}
 footer{padding:36px 0 48px;color:var(--muted);font-size:.9rem}
 </style>
-<section class="block"><div class="wrap"><div class="about">
-<h2>Structured and accurate.</h2>
-<div><p>My Mathematics background gives me a structured, accurate approach to every task. I'm fully proficient in HubSpot, Zoho, GoHighLevel and Canva.</p>
-<p>I earned my Bachelor of Secondary Education, Major in Mathematics, at Cebu Technological University, Consolacion Campus (2022 to 2026), while handling client work, so time management and reliability are habits for me.</p></div>
-</div></div></section>
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.sk .tile{padding:26px}
+.sk h3{font-size:1.3rem;margin-bottom:6px}
+.sk p{color:var(--muted);font-size:.94rem;margin-bottom:14px}
+.sk .chips{gap:6px}
+.sk .chip{font-size:.82rem;padding:5px 12px}
+.edu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;align-items:center;margin-top:16px}
+.edu h3{font-size:1.3rem}
+.edu span{color:var(--muted);font-weight:600}
+.edu p{color:var(--muted)}
+@media (max-width:760px){.edu{grid-template-columns:1fr}}
+</style>
+<section class="block" id="skills"><div class="wrap">
+<div class="kicker">Skills</div>
+<h2 class="t">What I'm good at</h2>
+<div class="sk">
+<div class="tile"><h3>Administrative and VA</h3><p>Keeping your day organized so nothing slips.</p><div class="chips"><span class="chip">Calendar management</span><span class="chip">Email handling</span><span class="chip">Google Workspace</span><span class="chip">MS Office Suite</span></div></div>
+<div class="tile"><h3>Data entry and management</h3><p>Fast, accurate records you can trust.</p><div class="chips"><span class="chip">Fast and accurate typing</span><span class="chip">Excel</span><span class="chip">Google Sheets</span><span class="chip">Data cleaning</span><span class="chip">Reporting</span></div></div>
+<div class="tile"><h3>Appointment setting</h3><p>More booked calls and fewer missed ones.</p><div class="chips"><span class="chip">Lead outreach</span><span class="chip">Scheduling</span><span class="chip">Client follow-ups</span><span class="chip">Pipeline management</span></div></div>
+<div class="tile"><h3>CRM management</h3><p>Clean contacts and a pipeline that stays current.</p><div class="chips"><span class="chip">HubSpot</span><span class="chip">Zoho CRM</span><span class="chip">Streak</span><span class="chip">GoHighLevel</span></div></div>
+<div class="tile"><h3>Design and content</h3><p>Graphics and short videos that match your brand.</p><div class="chips"><span class="chip">Canva</span><span class="chip">Social media graphics</span><span class="chip">Brand materials</span><span class="chip">Short-form video</span><span class="chip">Captions</span><span class="chip">TikTok and Reels</span></div></div>
+<div class="tile"><h3>Social media management</h3><p>Consistent posting and a responsive community.</p><div class="chips"><span class="chip">Content planning</span><span class="chip">Scheduling</span><span class="chip">Audience engagement</span><span class="chip">Meta Business Suite</span></div></div>
+<div class="tile"><h3>Bookkeeping</h3><p>Tidy financial records that are easy to review.</p><div class="chips"><span class="chip">Expense tracking</span><span class="chip">Invoicing</span><span class="chip">Account reconciliation</span><span class="chip">Financial records</span></div></div>
+</div>
+<div class="tile edu"><div><h3>Education</h3><span>2022 to 2026</span></div><p>Bachelor of Secondary Education, Major in Mathematics, Cebu Technological University, Consolacion Campus. Graduated May 2026, after completing client work alongside full-time studies.</p></div>
+</div></section>
 <section class="block" id="contact"><div class="wrap">
 <div class="contact">
 <h2>Need a reliable VA?</h2>
